@@ -1,11 +1,5 @@
 # NicingMan-zzz
 
-Smart Contract Security Researcher and Systems Auditor specializing in EVM architecture, vulnerability research, and PoC development using Foundry. Background in offensive security, threat intelligence, and OSINT.
-
-For private audits, protocol security reviews, or technical engagements:
-- **Email:** [NicingMan@proton.me](mailto:NicingMan@proton.me)
-- **Discord:** `@a2a_2a2`
-
 ---
 
 ## Highlights
