@@ -1,5 +1,19 @@
 # NicingMan-zzz
 
+CS (AI) undergrad based in Kuala Lumpur, Malaysia. Focused on software security, Linux automation, and vulnerability research.
+
+### What I do
+- **Security & Auditing:** Competitive smart contract auditor on [Sherlock](https://audits.sherlock.xyz/watson/NicingMan) (#29 of 350 selected submissions in the Metric Protocol audit), plus web app pentesting and OSINT research.
+- **Automation:** Writing Python and Bash scripts on Linux (Ubuntu/WSL) to parse structured data and automate security and research workflows.
+- **Currently exploring:** Open-source supply chain security (SBOMs, OpenSSF Scorecard, OSV, GUAC) and cloud security.
+
+### Stack
+`Python` · `Bash` · `Linux (WSL/Ubuntu)` · `SQL` · `Java` · `Solidity` · `Git` · `Foundry`
+
+### Links
+- [Sherlock Profile](https://audits.sherlock.xyz/watson/NicingMan)
+- [akhyaralham@gmail.com](mailto:akhyaralham@gmail.com)
+
 ---
 
 ## Highlights
