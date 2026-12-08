@@ -17,7 +17,7 @@ CS (AI) undergrad based in Kuala Lumpur, Malaysia. Focused on software security,
 ---
 
 ## Highlights
-- **[Sherlock Portfolio](https://audits.sherlock.xyz/watson/NicingMan):** Ranked **#29 / 3,307** in the Metric Protocol audit.
+- **[Sherlock Portfolio](https://audits.sherlock.xyz/watson/NicingMan):**
 - **Financial Fraud Disruption:** Authored an OSINT investigation uncovering an unregistered bank and fabricated leadership, halting a multi-million dollar fraudulent transaction.
 - **Offensive Infrastructure:** Executed production penetration testing for commercial infrastructure, isolating active API leaks and legacy gateways.
 
