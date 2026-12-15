@@ -27,7 +27,7 @@ CS (AI) undergrad based in Kuala Lumpur, Malaysia. Focused on software security,
 
 | Date | Platform | Contest | Category | Language | Result / Ranking |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Jul 2026 | Sherlock | Metric Protocol | AMM / DEX | Solidity | **#29 / 3,307** |
+| Jul 2026 | Sherlock | Metric Protocol | AMM / DEX | Solidity | **#29 / 350** |
 | 2026 | Sherlock | Tare | Smart Contract | Solidity | Participant |
 | 2026 | Sherlock | Darts | Smart Contract | Solidity | Participant |
 
