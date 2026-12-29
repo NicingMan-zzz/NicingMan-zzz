@@ -12,7 +12,7 @@ CS (AI) undergrad based in Kuala Lumpur, Malaysia. Focused on software security,
 
 ### Links
 - [Sherlock Profile](https://audits.sherlock.xyz/watson/NicingMan)
-- [akhyaralham@gmail.com](mailto:akhyaralham@gmail.com)
+- [nicingmangit@gmail.com](mailto:nicingmangit@gmail.com)
 
 ---
 
