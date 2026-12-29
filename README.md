@@ -8,7 +8,7 @@ CS (AI) undergrad based in Kuala Lumpur, Malaysia. Focused on software security,
 - **Currently exploring:** Open-source supply chain security (SBOMs, OpenSSF Scorecard, OSV, GUAC) and cloud security.
 
 ### Stack
-`Python` · `Bash` · `Linux (WSL/Ubuntu)` · `SQL` · `Java` · `Solidity` · `Git` · `Foundry`
+  `Python` · `Bash` · `Linux (WSL/Ubuntu)` · `SQL` · `Java` · `Solidity` · `Git` · `Foundry` · `GO` 
 
 ### Links
 - [Sherlock Profile](https://audits.sherlock.xyz/watson/NicingMan)
